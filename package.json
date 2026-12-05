@@ -1,0 +1,19 @@
+{
+  "name": "ffv7-verbindungstest",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@trystero-p2p/mqtt": "0.27.0",
+    "@trystero-p2p/nostr": "0.27.0",
+    "@trystero-p2p/torrent": "0.27.0"
+  },
+  "devDependencies": {
+    "vite": "8.3.8"
+  }
+}

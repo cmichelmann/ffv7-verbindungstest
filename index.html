@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>final_final_v7 · Verbindungstest</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <div class="kicker">final_final_v7 · Nordhof Reloaded</div>
+      <h1>Verbindungstest</h1>
+      <p class="lead">Diese Seite auf <b>zwei Rechnern</b> öffnen und auf beiden <b>denselben Code</b> eintragen. Sie prüft, ob sich die Rechner direkt verbinden können, so wie es der Mehrspieler später braucht.</p>
+    </header>
+
+    <section class="code">
+      <label for="code">Code</label>
+      <input id="code" maxlength="6" autocomplete="off" spellcheck="false" />
+      <button id="go" type="button">Verbinden</button>
+      <span id="me" class="me"></span>
+    </section>
+
+    <section id="verdict" class="verdict wait">Code eintragen und auf <b>Verbinden</b> klicken.</section>
+
+    <table id="rows">
+      <thead>
+        <tr><th>Weg</th><th>Treffpunkt erreichbar</th><th>anderer Rechner gefunden</th><th>direkte Verbindung</th><th>Reaktionszeit</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <section id="takt" class="takt" hidden></section>
+
+    <section class="foot">
+      <button id="copy" type="button" disabled>📋 Ergebnis kopieren</button>
+      <span id="copied" class="copied"></span>
+    </section>
+
+    <details class="help">
+      <summary>Was wird hier geprüft?</summary>
+      <ul>
+        <li><b>Treffpunkt:</b> ein öffentlicher Dienst im Internet, über den sich zwei Rechner mit demselben Code finden. Es gibt drei verschiedene, einer reicht. Ist keiner erreichbar, sperrt das Firmen-Netz sie.</li>
+        <li><b>Direkte Verbindung:</b> Danach reden die beiden Chrome-Fenster direkt miteinander, ohne Server dazwischen (wie bei einem Videocall). Der Treffpunkt sieht davon nichts.</li>
+        <li><b>Weg:</b> „im selben Netz“ heißt durchs Büro-Netz (oder VPN), „übers Internet“ heißt quer durchs Netz, „Weiterleitung“ heißt über einen fremden Server.</li>
+        <li><b>Takt-Test:</b> Beide schicken 6 Sekunden lang 60 Päckchen pro Sekunde, so viel wie im Spiel. Gleichmäßige Abstände heißen: läuft flüssig.</li>
+      </ul>
+    </details>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
